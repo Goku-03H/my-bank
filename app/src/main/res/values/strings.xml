@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">MyBank</string>
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="signup_prompt">Not yet registered? SignUp Now</string>
+    <string name="create_account">Create Account</string>
+    <string name="new_email">New Email</string>
+    <string name="new_password">New Password</string>
+    <string name="user_name">User Name</string>
+    <string name="new_balance">New Balance</string>
+    <string name="signup">Signup</string>
+    <string name="login_prompt">already registered? Login Now</string>
+    <string name="textview">TextView</string>
+    <string name="balance">Balance</string>
+    <string name="account_number">Account Number</string>
+    <string name="money_transaction">Money Transaction</string>
+    <string name="transaction_history">Transaction History</string>
+    <string name="logout">Logout</string>
+</resources>
